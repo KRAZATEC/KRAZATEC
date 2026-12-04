@@ -1,12 +1,16 @@
- <div align="center">
+<div align="center">
 
-<img src="assets/krazatec-logo.webp" width="150" alt="KRAZATEC Abstract Metallic Emblem" />
-
-<br/>
-
-<img src="assets/krazatec-banner.webp" width="100%" alt="T. Subham Patro — Build, Explore, Research" />
+<img src="./krazatec-logo.png"
+     width="150"
+     alt="KRAZATEC Abstract Metallic Emblem" />
 
 <br/>
+
+<img src="./krazatec-banner.png"
+     width="100%"
+     alt="T. Subham Patro — Build, Explore, Research" />
+
+<br/><br/>
 
 ### AI / ML ENGINEERING · SOFTWARE DEVELOPMENT · CYBERSECURITY · RESEARCH
 
