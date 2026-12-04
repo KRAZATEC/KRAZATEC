@@ -1,13 +1,19 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:05070B,55:101722,100:05070B&height=190&section=header&text=KRAZATEC&fontSize=58&fontColor=E8EDF5&fontAlignY=43&desc=ENGINEERING%20INTELLIGENCE.%20EXPLORING%20POSSIBILITIES.&descSize=13&descColor=76B8FF&descAlignY=68" width="100%" />
+<img src="assets/krazatec-logo.webp" width="150" alt="KRAZATEC Abstract Metallic Emblem" />
 
-### AI / ML ENGINEERING · SOFTWARE DEVELOPMENT · SYSTEMS EXPLORATION
+<br/>
+
+<img src="assets/krazatec-banner.webp" width="100%" alt="T. Subham Patro — Build, Explore, Research" />
+
+<br/>
+
+### AI / ML ENGINEERING · SOFTWARE DEVELOPMENT · CYBERSECURITY · RESEARCH
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0B0F16?style=for-the-badge&logo=linkedin&logoColor=76B8FF)](https://linkedin.com/in/krazatec)
 [![GitHub](https://img.shields.io/badge/GITHUB-0B0F16?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/KRAZATEC)
-[![Email](https://img.shields.io/badge/EMAIL-0B0F16?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:subham.t.patro.2005@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LEETCODE-0B0F16?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/krazatec)
+[![Email](https://img.shields.io/badge/EMAIL-0B0F16?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:subham.t.patro.2005@gmail.com)
 
 </div>
 
@@ -17,47 +23,67 @@
 
 I'm **T. Subham Patro**, an AI/ML-focused engineering student and software developer interested in building intelligent, useful, and dependable systems.
 
-My work and learning span **artificial intelligence, machine learning, backend engineering, cloud technologies, and cybersecurity**.
+My work explores the intersection of **Artificial Intelligence, Machine Learning, Software Engineering, Cybersecurity, and Cloud Technologies**.
 
-I enjoy taking ideas from exploration to implementation — understanding the problem, designing the system, building the solution, and improving it through experimentation.
+I enjoy transforming complex ideas into practical solutions through research, experimentation, system design, and implementation.
 
-- **Currently focused on:** AI/ML engineering, software systems, and applied research.
-- **Interested in:** Intelligent applications, reliable infrastructure, developer tools, and security-aware engineering.
-- **Approach:** Learn deeply. Build deliberately. Validate continuously.
+- **Education:** B.Tech — Computer Science and Business Systems
+- **Current focus:** AI/ML Engineering and Advanced Software Development
+- **Interests:** Intelligent Systems, Applied AI, Cybersecurity, Distributed Systems and Research
+- **Philosophy:** Build. Explore. Research.
 
-> I'm interested in technology not only for what it can do, but for how thoughtfully it can be engineered.
+> Engineering intelligence. Exploring possibilities.
 
 ---
 
 ## 02 / AREAS OF EXPLORATION
 
-| DOMAIN | AREAS |
+| DOMAIN | FOCUS AREAS |
 |:--|:--|
-| **Artificial Intelligence** | Machine Learning, Deep Learning, Generative AI, Model Evaluation |
-| **Software Engineering** | Backend Development, APIs, Data Structures, System Design |
-| **Cloud & Infrastructure** | Cloud Platforms, Docker, CI/CD, Deployment |
+| **Artificial Intelligence** | Machine Learning, Deep Learning, Generative AI, LLMs, Model Evaluation |
+| **Software Engineering** | Backend Systems, APIs, Data Structures, System Design |
+| **Cloud & Infrastructure** | AWS, Azure, Google Cloud, Docker, CI/CD |
 | **Cybersecurity** | Network Security, Secure Development, Vulnerability Assessment |
+| **Research & Innovation** | Applied AI, Intelligent Systems, Explainability, Experimentation |
 
 ---
 
-## 03 / SELECTED WORK
+## 03 / FLAGSHIP PROJECTS
 
-A selection of projects representing the engineering directions I'm exploring.
+A selection of my major engineering projects and areas of exploration.
+
+### 01 — SENTINEL
+**Machine Learning Systems & Model Monitoring**
+
+Exploring the reliability, monitoring, and evaluation of intelligent systems.
+
+### 02 — ATLAS
+**Document Intelligence & Structured Information**
+
+Exploring intelligent document processing and information organization.
+
+### 03 — EDGEWISE
+**Edge Computing & Distributed Systems**
+
+Exploring distributed infrastructure and intelligent edge-based systems.
+
+### 04 — VERITAS
+**Explainable & Trustworthy Intelligence**
+
+Exploring transparency, evidence, and explainability in intelligent systems.
+
+### 05 — CASUALIS
+**Context-Aware & Adaptive Intelligence**
+
+Exploring adaptive intelligence and contextual decision-making.
 
 <div align="center">
 
-| PROJECT | ENGINEERING THEME |
-|:--|:--|
-| **SENTINEL** | Machine Learning Systems & Model Monitoring |
-| **ATLAS** | Document Intelligence & Structured Information |
-| **EDGEWISE** | Edge Computing & Distributed Systems |
-| **VERITAS** | Explainability & Trustworthy Decisions |
-| **CASUALIS** | Context-Aware & Adaptive Intelligence |
+[![Explore Repositories](https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-176BFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KRAZATEC?tab=repositories)
 
 </div>
 
-**Explore my repositories:**  
-[GitHub Projects →](https://github.com/KRAZATEC?tab=repositories)
+*Refer to individual project repositories for verified features, implementation details, architecture, and current development status.*
 
 ---
 
@@ -73,7 +99,7 @@ A selection of projects representing the engineering directions I'm exploring.
 ![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=3178C6)
 ![SQL](https://img.shields.io/badge/SQL-111827?style=flat-square&logo=postgresql&logoColor=4169E1)
 
-### AI / Machine Learning & Data
+### Artificial Intelligence & Machine Learning
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-111827?style=flat-square&logo=pytorch&logoColor=EE4C2C)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-111827?style=flat-square&logo=tensorflow&logoColor=FF6F00)
@@ -103,27 +129,31 @@ A selection of projects representing the engineering directions I'm exploring.
 
 ---
 
-## 05 / EXPERIENCE
+## 05 / PROFESSIONAL EXPERIENCE
 
-### AI & ML Intern — JMR INFOTECH
-*May – June 2026 · Bengaluru, India*
+### AI & ML INTERN — JMR INFOTECH
+**May 2026 – June 2026 | Bengaluru, India**
 
-Worked on AI/ML-oriented workflows in a BFSI platform context, with exposure to automation, predictive analytics, data integration, and cloud/MLOps practices.
+- Worked on AI/ML-oriented workflows in a BFSI platform context.
+- Gained experience with automation and predictive analytics workflows.
+- Explored data integration and cloud/MLOps practices.
 
-### AI Intern — SPRINGER CAPITAL
-*February – May 2026 · Remote*
+### AI INTERN — SPRINGER CAPITAL
+**February 2026 – May 2026 | Remote**
 
-Worked on data pipelines, model evaluation, and an investment sentiment analysis project, with exposure to Python-based data workflows and machine learning frameworks.
+- Worked on Python-based data pipelines.
+- Explored model evaluation and performance validation.
+- Contributed to an investment sentiment analysis project.
 
 ---
 
-## 06 / CREDENTIALS
+## 06 / CERTIFICATIONS
 
-- Microsoft Azure Security Engineer Associate (AZ-500)
+- Microsoft Azure Security Engineer Associate — AZ-500
 - Google Cloud Cybersecurity Professional Certificate
 - IBM Artificial Intelligence Fundamentals
 - INE Certified Cloud Associate
-- Certified Cyber Security Analyst (C3SA)
+- Certified Cyber Security Analyst — C3SA
 
 ---
 
@@ -131,11 +161,13 @@ Worked on data pipelines, model evaluation, and an investment sentiment analysis
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=KRAZATEC&show_icons=true&hide_border=true&bg_color=0B0F16&title_color=76B8FF&icon_color=76B8FF&text_color=E5E7EB" />
+### CONTRIBUTION STREAK
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KRAZATEC&layout=compact&hide_border=true&bg_color=0B0F16&title_color=76B8FF&text_color=E5E7EB" />
+<img src="https://streak-stats.demolab.com?user=KRAZATEC&theme=transparent&hide_border=true&background=0B0F16&ring=76B8FF&fire=76B8FF&currStreakLabel=76B8FF&sideLabels=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" width="95%" alt="KRAZATEC GitHub Contribution Streak" />
 
-<img width="92%" src="https://streak-stats.demolab.com?user=KRAZATEC&hide_border=true&background=0B0F16&ring=76B8FF&fire=76B8FF&currStreakLabel=76B8FF&sideLabels=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" />
+<br/><br/>
+
+[![GitHub Profile](https://img.shields.io/badge/VIEW_GITHUB_PROFILE-176BFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KRAZATEC)
 
 </div>
 
@@ -143,16 +175,17 @@ Worked on data pipelines, model evaluation, and an investment sentiment analysis
 
 ## 08 / CURRENTLY EXPLORING
 
-- Building and refining applied AI/ML projects.
-- Strengthening software engineering and backend foundations.
-- Exploring trustworthy, explainable, and security-aware intelligent systems.
-- Learning through implementation, documentation, and research.
+- Advanced AI and Machine Learning engineering.
+- Research-driven intelligent applications.
+- Trustworthy and explainable AI systems.
+- Scalable backend and distributed architectures.
+- Security-aware software engineering.
 
 ---
 
 ## 09 / CONNECT
 
-Have an interesting engineering problem, research idea, or open-source collaboration in mind? Feel free to reach out.
+I'm open to meaningful conversations around AI engineering, research, software development, and innovative technology.
 
 <div align="center">
 
@@ -160,8 +193,14 @@ Have an interesting engineering problem, research idea, or open-source collabora
 
 [![Email](https://img.shields.io/badge/START_A_CONVERSATION-171B24?style=for-the-badge&logo=gmail&logoColor=white)](mailto:subham.t.patro.2005@gmail.com)
 
-### BUILD. RESEARCH. EXPERIMENT. ENGINEER.
+<br/>
 
-**© KRAZATEC · T. Subham Patro**
+<img src="assets/krazatec-logo.webp" width="75" alt="KRAZATEC emblem" />
+
+### BUILD. EXPLORE. RESEARCH.
+
+**ENGINEERING INTELLIGENCE. EXPLORING POSSIBILITIES.**
+
+<sub>© KRAZATEC · T. Subham Patro</sub>
 
 </div>
