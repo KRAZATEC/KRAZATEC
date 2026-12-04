@@ -1,14 +1,10 @@
 <div align="center">
 
-<img src="./krazatec-logo.png"
-     width="150"
-     alt="KRAZATEC Abstract Metallic Emblem" />
+<img src="https://raw.githubusercontent.com/KRAZATEC/KRAZATEC/main/Futuristic%20Blue-Core%20Metallic%20Aperture%20Logo.png" width="150" alt="KRAZATEC Abstract Metallic Emblem" />
 
 <br/>
 
-<img src="./krazatec-banner.png"
-     width="100%"
-     alt="T. Subham Patro — Build, Explore, Research" />
+<img src="https://raw.githubusercontent.com/KRAZATEC/KRAZATEC/main/TP%20Subham%20Patro_%20Build%2C%20Explore%2C%20Research-11.png" width="100%" alt="T. Subham Patro — Build, Explore, Research" />
 
 <br/><br/>
 
