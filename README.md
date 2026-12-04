@@ -1,8 +1,16 @@
- <div align="center">
+<div align="center">
 
-<img src="https://raw.githubusercontent.com/KRAZATEC/KRAZATEC/main/TP%20Subham%20Patro_%20Build%2C%20Explore%2C%20Research-11.png" width="100%" alt="T. Subham Patro — Build, Explore, Research" />
+<img src="./assets/animations/aperture-rotation.gif" width="170" alt="Animated KRAZATEC aperture emblem" />
+
+<br/>
+
+<img src="./assets/krazatec-banner.webp" width="100%" alt="T. Subham Patro — Build, Explore, Research" />
 
 <br/><br/>
+
+### `BUILD` &nbsp;·&nbsp; `EXPLORE` &nbsp;·&nbsp; `RESEARCH`
+
+**AI / ML ENGINEERING · SOFTWARE SYSTEMS · CYBERSECURITY · RESEARCH**
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0B0F16?style=for-the-badge&logo=linkedin&logoColor=76B8FF)](https://linkedin.com/in/krazatec)
 [![GitHub](https://img.shields.io/badge/GITHUB-0B0F16?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/KRAZATEC)
@@ -11,9 +19,7 @@
 
 <br/>
 
-`BUILD` &nbsp;·&nbsp; `EXPLORE` &nbsp;·&nbsp; `RESEARCH`
-
-**AI / ML ENGINEERING · SOFTWARE SYSTEMS · CYBERSECURITY · RESEARCH**
+`KRAZATEC // ENGINEERING INTELLIGENCE. EXPLORING POSSIBILITIES.`
 
 </div>
 
@@ -21,133 +27,147 @@
 
 <div align="center">
 
-### 00 / ENGINEERING MANIFESTO
+<img src="./assets/pixel-divider.svg" width="100%" alt="" />
 
-*I don't just explore technology. I build with it, question it, and push its possibilities.*
+### 00 / SYSTEM INITIALIZATION
+
+<img src="./assets/animations/terminal-boot.gif" width="100%" alt="Animated KRAZATEC terminal boot sequence" />
 
 </div>
 
-## 01 / IDENTITY MATRIX
+## 01 / IDENTITY
 
-I'm **T. Subham Patro**, an engineering student and developer focused on the intersection of Artificial Intelligence, Machine Learning, Software Engineering, and Cybersecurity.
+I'm **T. Subham Patro**, a Computer Science and Business Systems undergraduate at GITAM University, graduating in 2027.
 
-My approach combines engineering fundamentals, practical implementation, experimentation, and research-oriented thinking.
+I work across AI/ML engineering, software development, cybersecurity, and applied research. I enjoy turning complex problems into practical systems, exploring how intelligent technologies behave, and building software with an emphasis on reliability, security, and thoughtful architecture.
 
-I am particularly interested in developing intelligent systems that are not only functional, but also reliable, explainable, secure, and scalable.
-
-| IDENTIFIER | DETAILS |
+| FIELD | PROFILE |
 |:--|:--|
-| Name | T. Subham Patro |
-| Brand | KRAZATEC |
+| Identity | KRAZATEC |
 | Education | B.Tech — Computer Science and Business Systems |
 | University | GITAM University |
 | Graduation | 2027 |
 | CGPA | 8.23 / 10 |
-| Primary focus | AI / ML Engineering |
+| Focus | AI/ML · Software Engineering · Cybersecurity |
 | Location | Bengaluru, India |
 
 ## 02 / ENGINEERING DOMAINS
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| 01 — INTELLIGENCE | 02 — SYSTEMS |
-|:--:|:--:|
-| Machine Learning | Backend Engineering |
-| Deep Learning | System Architecture |
-| Generative AI | Distributed Systems |
-| LLM Applications | API Development |
+**01 — INTELLIGENCE**
 
-| 03 — SECURITY | 04 — RESEARCH |
-|:--:|:--:|
-| Network Security | Applied AI Research |
-| Secure Development | Model Evaluation |
-| Threat Detection | Explainable AI |
-| Cloud Security | Experimentation |
+- Machine Learning
+- Deep Learning
+- Generative AI
+- LLM applications
 
-</div>
+</td>
+<td width="50%" valign="top">
 
-## 03 / FLAGSHIP ENGINEERING ARCHIVE
+**02 — SYSTEMS**
 
-Five major projects representing my primary engineering interests.
+- Backend engineering
+- API development
+- System architecture
+- Distributed systems
 
-> The descriptions below communicate project direction. Refer to the individual repositories for verified implementation details, features, and technical documentation.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### 01 — SENTINEL
+**03 — SECURITY**
 
-**MODEL INTELLIGENCE / OBSERVABILITY**
+- Network security
+- Secure development
+- Threat detection
+- Cloud security
 
-Exploring the reliability, monitoring, and evaluation of machine learning systems.
+</td>
+<td width="50%" valign="top">
 
-`AI / ML` `MODEL MONITORING` `ENGINEERING`
+**04 — RESEARCH**
 
----
+- Applied AI research
+- Model evaluation
+- Explainable AI
+- Experimentation
 
-### 02 — ATLAS
+</td>
+</tr>
+</table>
 
-**DOCUMENT INTELLIGENCE / INFORMATION SYSTEMS**
+## 03 / FLAGSHIP PROJECT ARCHIVE
 
-Exploring intelligent document processing, structured information, and data organization.
+*Five project identities representing the areas I am building and exploring. See each repository for implementation status, technical details, and current documentation.*
 
-`DOCUMENT INTELLIGENCE` `DATA` `AI`
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="./assets/sentinel.svg" width="100%" alt="Sentinel project visual"/>
+**SENTINEL**  
+Model intelligence / observability
 
----
+Exploring the reliability, monitoring, and evaluation of machine-learning systems.
+</td>
+<td width="50%" valign="top">
+<img src="./assets/atlas.svg" width="100%" alt="Atlas project visual"/>
+**ATLAS**  
+Document intelligence / information systems
 
-### 03 — EDGEWISE
+Exploring intelligent document processing and structured information.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="./assets/edgewise.svg" width="100%" alt="Edgewise project visual"/>
+**EDGEWISE**  
+Edge computing / distributed systems
 
-**EDGE COMPUTING / DISTRIBUTED SYSTEMS**
+Exploring distributed infrastructure and intelligent systems at the edge.
+</td>
+<td width="50%" valign="top">
+<img src="./assets/veritas.svg" width="100%" alt="Veritas project visual"/>
+**VERITAS**  
+Explainability / trustworthy intelligence
 
-Exploring distributed infrastructure, edge computing, and intelligent systems closer to the point of data generation.
-
-`EDGE COMPUTING` `DISTRIBUTED SYSTEMS`
-
----
-
-### 04 — VERITAS
-
-**EXPLAINABILITY / TRUSTWORTHY INTELLIGENCE**
-
-Exploring explainability, evidence-based reasoning, and transparency in intelligent systems.
-
-`EXPLAINABLE AI` `TRUSTWORTHY AI` `RESEARCH`
-
----
-
-### 05 — CASUALIS
-
-**CONTEXTUAL / ADAPTIVE INTELLIGENCE**
+Exploring transparency, evidence, and explainability in intelligent systems.
+</td>
+</tr>
+<tr>
+<td colspan="2">
+<img src="./assets/casualis.svg" width="100%" alt="Casualis project visual"/>
+**CASUALIS**  
+Contextual / adaptive intelligence
 
 Exploring context-aware intelligence and adaptive computational approaches.
+</td>
+</tr>
+</table>
 
-`ADAPTIVE SYSTEMS` `CONTEXTUAL AI`
-
----
-
-<div align="center">
-
-[![Explore All Projects](https://img.shields.io/badge/EXPLORE_THE_ENGINEERING_ARCHIVE-176BFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KRAZATEC?tab=repositories)
-
-</div>
+[![Explore repositories](https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-176BFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KRAZATEC?tab=repositories)
 
 ## 04 / ENGINEERING PIPELINE
-
-How I approach building and investigating technical systems.
 
 ```mermaid
 flowchart TD
     A["01 / PROBLEM DISCOVERY"] --> B["02 / RESEARCH & ANALYSIS"]
     B --> C["03 / SYSTEM DESIGN"]
-    C --> D["04 / ENGINEERING & IMPLEMENTATION"]
+    C --> D["04 / IMPLEMENTATION"]
     D --> E["05 / TESTING & EVALUATION"]
     E --> F["06 / DEPLOYMENT"]
-    F --> G["07 / ITERATION & IMPROVEMENT"]
+    F --> G["07 / ITERATION"]
 
-    style A fill:#101A2B,stroke:#367FFF,color:#FFFFFF
-    style B fill:#101A2B,stroke:#367FFF,color:#FFFFFF
-    style C fill:#101A2B,stroke:#367FFF,color:#FFFFFF
-    style D fill:#101A2B,stroke:#367FFF,color:#FFFFFF
-    style E fill:#101A2B,stroke:#367FFF,color:#FFFFFF
-    style F fill:#101A2B,stroke:#367FFF,color:#FFFFFF
-    style G fill:#101A2B,stroke:#367FFF,color:#FFFFFF
+    style A fill:#101722,stroke:#398dff,color:#fff
+    style B fill:#101722,stroke:#398dff,color:#fff
+    style C fill:#101722,stroke:#398dff,color:#fff
+    style D fill:#101722,stroke:#398dff,color:#fff
+    style E fill:#101722,stroke:#398dff,color:#fff
+    style F fill:#101722,stroke:#398dff,color:#fff
+    style G fill:#101722,stroke:#398dff,color:#fff
 ```
 
 **Engineering principles**
@@ -158,19 +178,18 @@ flowchart TD
 - Build with maintainability, security, and reliability in mind.
 - Treat experimentation as an essential part of engineering.
 
-## 05 / TECHNICAL CAPABILITY MAP
+## 05 / TECHNICAL STACK
 
-### Programming Languages
+**LANGUAGES**
 
 ![Python](https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=3776AB)
 ![Java](https://img.shields.io/badge/Java-111827?style=flat-square&logo=openjdk&logoColor=ED8B00)
 ![C](https://img.shields.io/badge/C-111827?style=flat-square&logo=c&logoColor=A8B9CC)
 ![C++](https://img.shields.io/badge/C++-111827?style=flat-square&logo=cplusplus&logoColor=00599C)
 ![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=3178C6)
 ![SQL](https://img.shields.io/badge/SQL-111827?style=flat-square&logo=postgresql&logoColor=4169E1)
 
-### AI / Machine Learning
+**AI / MACHINE LEARNING**
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-111827?style=flat-square&logo=pytorch&logoColor=EE4C2C)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-111827?style=flat-square&logo=tensorflow&logoColor=FF6F00)
@@ -179,20 +198,20 @@ flowchart TD
 ![NumPy](https://img.shields.io/badge/NumPy-111827?style=flat-square&logo=numpy&logoColor=013243)
 ![MLflow](https://img.shields.io/badge/MLflow-111827?style=flat-square&logo=mlflow&logoColor=0194E2)
 
-### Generative AI & Intelligent Applications
+**GENERATIVE AI**
 
-![LangChain](https://img.shields.io/badge/LangChain-111827?style=flat-square&logo=langchain&logoColor=1C3C3C)
+![LangChain](https://img.shields.io/badge/LangChain-111827?style=flat-square&logo=langchain&logoColor=FFFFFF)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-111827?style=flat-square&logo=huggingface&logoColor=FFD21E)
-![OpenAI](https://img.shields.io/badge/LLM_Engineering-111827?style=flat-square&logo=openai&logoColor=FFFFFF)
+![LLM Engineering](https://img.shields.io/badge/LLM_Engineering-111827?style=flat-square&logo=openai&logoColor=FFFFFF)
 
-### Backend & Web Engineering
+**BACKEND / WEB**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-111827?style=flat-square&logo=fastapi&logoColor=009688)
 ![Flask](https://img.shields.io/badge/Flask-111827?style=flat-square&logo=flask&logoColor=FFFFFF)
 ![React](https://img.shields.io/badge/React-111827?style=flat-square&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-111827?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
 
-### Databases & Infrastructure
+**DATABASES / CLOUD / DEVOPS**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=4169E1)
 ![MongoDB](https://img.shields.io/badge/MongoDB-111827?style=flat-square&logo=mongodb&logoColor=47A248)
@@ -202,9 +221,8 @@ flowchart TD
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-111827?style=flat-square&logo=googlecloud&logoColor=4285F4)
 ![Docker](https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=2496ED)
 ![Linux](https://img.shields.io/badge/Linux-111827?style=flat-square&logo=linux&logoColor=FCC624)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-111827?style=flat-square&logo=githubactions&logoColor=2088FF)
 
-### Cybersecurity
+**CYBERSECURITY**
 
 ![Wireshark](https://img.shields.io/badge/Wireshark-111827?style=flat-square&logo=wireshark&logoColor=1679A7)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-111827?style=flat-square&logo=burpsuite&logoColor=FF6633)
@@ -212,38 +230,32 @@ flowchart TD
 
 ## 06 / PROFESSIONAL EXPERIENCE
 
-### JMR INFOTECH
-**AI & ML Intern**
+**JMR INFOTECH — AI & ML INTERN**  
+`MAY 2026 — JUNE 2026` · Bengaluru, India
 
-`MAY 2026 — JUNE 2026` · `BENGALURU, INDIA`
+- Worked on AI/ML workflows in a BFSI platform context.
+- Explored automation, predictive analytics, and data integration.
+- Gained exposure to cloud and MLOps practices.
 
-- Worked on AI/ML-oriented workflows in a BFSI platform context.
-- Gained experience with automation and predictive analytics workflows.
-- Explored data integration and cloud/MLOps practices.
-
-### SPRINGER CAPITAL
-**AI Intern**
-
-`FEBRUARY 2026 — MAY 2026` · `REMOTE`
+**SPRINGER CAPITAL — AI INTERN**  
+`FEBRUARY 2026 — MAY 2026` · Remote
 
 - Worked on Python-based data pipelines.
 - Explored model evaluation and performance validation.
 - Contributed to an investment sentiment analysis project.
 
-## 07 / RESEARCH & EXPERIMENTATION LOG
+## 07 / RESEARCH & EXPERIMENTATION
 
-Areas I am actively interested in exploring through technical projects, experiments, and research.
-
-| RESEARCH DIRECTION | QUESTIONS I WANT TO EXPLORE |
+| RESEARCH DIRECTION | EXPLORATION |
 |:--|:--|
-| TRUSTWORTHY AI | How can intelligent systems become more explainable and reliable? |
-| MODEL INTELLIGENCE | How can machine learning systems be monitored and evaluated effectively? |
-| AI SECURITY | How can AI contribute to security analysis and threat detection? |
-| INTELLIGENT SYSTEMS | How can AI agents and software systems work together effectively? |
-| DISTRIBUTED COMPUTING | How can intelligent workloads be designed for scalable infrastructure? |
+| Trustworthy AI | Explainability, reliability, model evaluation |
+| Model intelligence | Monitoring and performance analysis |
+| AI security | AI-assisted security analysis and threat detection |
+| Intelligent systems | LLM applications and agentic workflows |
+| Distributed computing | Scalable infrastructure and edge intelligence |
 
 <details>
-<summary><b>Research interests — expand</b></summary>
+<summary><b>Open research interests</b></summary>
 
 - Explainable and interpretable machine learning.
 - Model evaluation and reliability.
@@ -256,8 +268,6 @@ Areas I am actively interested in exploring through technical projects, experime
 
 ## 08 / CREDENTIAL VAULT
 
-Professional certifications and technical learning credentials.
-
 | CERTIFICATION | ISSUER |
 |:--|:--|
 | Azure Security Engineer Associate — AZ-500 | Microsoft |
@@ -266,21 +276,17 @@ Professional certifications and technical learning credentials.
 | Certified Cloud Associate | INE |
 | Certified Cyber Security Analyst — C3SA | Certification provider |
 
-*Add individual credential verification links and completion dates when available.*
+*Credential verification links and dates can be added to each entry.*
 
 ## 09 / GITHUB ACTIVITY
 
 <div align="center">
 
-### CONTRIBUTION STREAK
-
-<img src="https://streak-stats.demolab.com?user=KRAZATEC&theme=transparent&hide_border=true&background=0B0F16&ring=76B8FF&fire=76B8FF&currStreakLabel=76B8FF&sideLabels=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" width="95%" alt="KRAZATEC GitHub Contribution Streak" />
+<img src="https://streak-stats.demolab.com?user=KRAZATEC&theme=transparent&hide_border=true&background=0B0F16&ring=398dff&fire=76b8ff&currStreakLabel=76b8ff&sideLabels=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" width="95%" alt="KRAZATEC GitHub contribution streak"/>
 
 <br/><br/>
 
-[![Repositories](https://img.shields.io/badge/EXPLORE_REPOSITORIES-176BFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KRAZATEC?tab=repositories)
-
-[![GitHub](https://img.shields.io/badge/VISIT_GITHUB-111827?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/KRAZATEC)
+[![Repositories](https://img.shields.io/badge/OPEN_PROJECT_ARCHIVE-176BFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KRAZATEC?tab=repositories)
 
 </div>
 
@@ -293,46 +299,29 @@ Technology is not limited to writing code. I am interested in understanding the 
 - Experimenting with new tools and frameworks.
 - Studying the intersection of AI, security, and society.
 
-## 11 / CONNECT TERMINAL
+## 11 / CONNECTION TERMINAL
 
 <div align="center">
 
-**ESTABLISH CONNECTION**
+<img src="./assets/animations/terminal-boot.gif" width="100%" alt="KRAZATEC terminal animation"/>
 
-</div>
+**LET'S BUILD SOMETHING MEANINGFUL.**
 
-```bash
-$ whoami
+[![LINKEDIN](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-176BFF?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/krazatec)
+[![EMAIL](https://img.shields.io/badge/START_A_CONVERSATION-111827?style=for-the-badge&logo=gmail&logoColor=white)](mailto:subham.t.patro.2005@gmail.com)
 
-T. Subham Patro
-AI/ML Engineering | Software Development | Research
+<br/>
 
-$ locate --profile
-
-github.com/KRAZATEC
-linkedin.com/in/krazatec
-
-$ initiate --conversation
-```
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-176BFF?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/krazatec)
-
-[![Email](https://img.shields.io/badge/START_A_CONVERSATION-111827?style=for-the-badge&logo=gmail&logoColor=white)](mailto:subham.t.patro.2005@gmail.com)
-
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/KRAZATEC/KRAZATEC/main/Futuristic%20Blue-Core%20Metallic%20Aperture%20Logo.png" width="75" alt="KRAZATEC emblem" />
+<img src="./assets/animations/aperture-rotation.gif" width="90" alt="KRAZATEC aperture animation"/>
 
 ### KRAZATEC
 
-**BUILD. EXPLORE. RESEARCH.**
+`BUILD. EXPLORE. RESEARCH.`
 
 <sub>ENGINEERING INTELLIGENCE. EXPLORING POSSIBILITIES.</sub>
 
 <br/>
 
-<sub>© 2026 T. Subham Patro · KRAZATEC</sub>
+<sub>© 2026 T. Subham Patro</sub>
 
 </div>
