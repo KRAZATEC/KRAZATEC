@@ -1,9 +1,5 @@
  <div align="center">
 
-<img src="https://raw.githubusercontent.com/KRAZATEC/KRAZATEC/main/Futuristic%20Blue-Core%20Metallic%20Aperture%20Logo.png" width="145" alt="KRAZATEC Metallic Aperture Emblem" />
-
-<br/><br/>
-
 <img src="https://raw.githubusercontent.com/KRAZATEC/KRAZATEC/main/TP%20Subham%20Patro_%20Build%2C%20Explore%2C%20Research-11.png" width="100%" alt="T. Subham Patro — Build, Explore, Research" />
 
 <br/><br/>
